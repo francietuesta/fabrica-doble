@@ -1,0 +1,16 @@
+﻿{
+  "PE": {
+    "idioma": "es-PE",
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "voz_tts": "es-PE-CamilaNeural",
+    "envio": "Envio a todo el Peru"
+  },
+  "US": {
+    "idioma": "en-US",
+    "moneda": "USD",
+    "simbolo": "$",
+    "voz_tts": "en-US-JennyNeural",
+    "envio": "Free US shipping"
+  }
+}

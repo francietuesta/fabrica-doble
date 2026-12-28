@@ -1,0 +1,24 @@
+1
+00:00:00,100 --> 00:00:03,004
+Sales corriendo y te quedas sin desayuno?
+
+2
+00:00:02,954 --> 00:00:06,261
+Esta mini licuadora portátil te salva la mañana.
+
+3
+00:00:06,261 --> 00:00:11,136
+Echas tu fruta, presionas el botón y en treinta segundos tienes tu batido listo.
+
+4
+00:00:11,136 --> 00:00:14,693
+Se carga por USB y te da hasta quince usos.
+
+5
+00:00:14,693 --> 00:00:17,920
+Entra en cualquier mochila y se limpia en un minuto.
+
+6
+00:00:17,920 --> 00:00:21,977
+Aprovecha el precio de hoy y pide la tuya con envío a todo el Perú.
+

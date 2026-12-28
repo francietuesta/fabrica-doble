@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "proyector-galaxia-estrellas-wifi",
+    "pais": "PE",
+    "nombre": "Proyector Galaxia LED con Control Remoto",
+    "categoria": "Decoracion y Estilo",
+    "costo_usd": 8.0,
+    "precio_sugerido": 79.0,
+    "trends_pais_vivo": [
+      "meteoros geminidas",
+      "rio piura",
+      "cronograma de pagos banco de la nación",
+      "yrma guerrero",
+      "gansu"
+    ],
+    "detectado_en": "2026-12-14T15:23:24.497267+00:00"
+  },
+  {
+    "slug": "limpiador-facial-silicona-sonico",
+    "pais": "PE",
+    "nombre": "Cepillo Limpiador Facial de Silicona Sonico",
+    "categoria": "Cuidado Personal",
+    "costo_usd": 3.8,
+    "precio_sugerido": 35.0,
+    "trends_pais_vivo": [
+      "meteoros geminidas",
+      "rio piura",
+      "cronograma de pagos banco de la nación",
+      "yrma guerrero",
+      "gansu"
+    ],
+    "detectado_en": "2026-12-14T15:23:24.497267+00:00"
+  },
+  {
+    "slug": "proyector-galaxia-estrellas-wifi",
+    "pais": "US",
+    "nombre": "Star Galaxy LED Projector with Remote",
+    "categoria": "Decoracion y Estilo",
+    "costo_usd": 8.0,
+    "precio_sugerido": 34.99,
+    "trends_pais_vivo": [
+      "orcl",
+      "ps5 pro",
+      "netflix stock",
+      "boeing stock",
+      "now stock"
+    ],
+    "detectado_en": "2026-12-14T15:23:24.497267+00:00"
+  },
+  {
+    "slug": "limpiador-facial-silicona-sonico",
+    "pais": "US",
+    "nombre": "Sonic Silicone Facial Cleansing Brush",
+    "categoria": "Cuidado Personal",
+    "costo_usd": 3.8,
+    "precio_sugerido": 17.99,
+    "trends_pais_vivo": [
+      "orcl",
+      "ps5 pro",
+      "netflix stock",
+      "boeing stock",
+      "now stock"
+    ],
+    "detectado_en": "2026-12-14T15:23:24.497267+00:00"
+  }
+]

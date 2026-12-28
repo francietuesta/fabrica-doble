@@ -1,0 +1,662 @@
+﻿[
+  {
+    "id": "prod-001",
+    "pais": "PE",
+    "pais_nombre": "Perú",
+    "idioma": "es-PE",
+    "tono": "Español peruano natural y cercano, enfocado en practicidad y garantía.",
+    "slug": "mini-licuadora-portatil-usb",
+    "nombre": "Mini Licuadora Portátil USB Recargable",
+    "precio_venta": 59.90,
+    "precio_antes": 89.90,
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "url_tienda": "/PE/mini-licuadora-portatil-usb.html",
+    "voz_tts": "es-PE-CamilaNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Gancho de dolor / problema cotidiano",
+        "gancho_3s": "¿Sales corriendo y te quedas sin desayuno?",
+        "locucion_completa": "¿Sales corriendo y te quedas sin desayuno? Esta mini licuadora portátil te salva la mañana. Echas tu fruta, presionas el botón y en treinta segundos tienes tu batido listo. Se carga por USB y te da hasta quince usos. Entra en cualquier mochila y se limpia en un minuto. Aprovecha el precio de hoy y pide la tuya con envío a todo el Perú.",
+        "escenas": [
+          "Persona apurada mirando el reloj en la cocina, sin tiempo para desayunar.",
+          "Primer plano de la mini licuadora llenándose con fruta y leche.",
+          "La persona presiona el botón y el batido gira dentro del vaso.",
+          "La persona bebe el batido camino a la calle, sonriendo."
+        ],
+        "cta_comentario": "BATIDO",
+        "caption_seo": "Desayunos rápidos en segundos con esta licuadora portátil. #Peru #LicuadoraPortatil #VidaSana #DesayunoRapido"
+      },
+      {
+        "variante": 2,
+        "tipo": "Demostración rápida / antes y después",
+        "gancho_3s": "Mira lo que pasa cuando echas fruta aquí.",
+        "locucion_completa": "Mira lo que pasa cuando echas fruta aquí. Antes perdías minutos lavando la licuadora grande. Ahora echas tu fruta, un poco de leche y presionas. En treinta segundos tienes un batido cremoso sin ensuciar media cocina. Se carga por USB, rinde hasta quince usos y cabe en tu cartera. Pídelo hoy con envío rápido a Lima y provincias.",
+        "escenas": [
+          "Antes: licuadora grande llena de vasos sucios sobre el lavadero.",
+          "Ahora: fruta y leche entran en el vaso portátil.",
+          "El batido terminado se ve cremoso; primer plano del resultado.",
+          "La licuadora se enjuaga rápido bajo el caño."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Antes y después: batidos en 30 segundos sin ensuciar la cocina. #Peru #AntesYDespues #Batidos #CocinaPractica"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosidad / 3 razones por las que todos en Perú lo están usando",
+        "gancho_3s": "Tres razones por las que todos en Perú la están usando.",
+        "locucion_completa": "Tres razones por las que todos en Perú la están usando. Uno: preparas tu jugo en treinta segundos donde estés. Dos: se carga por USB y rinde hasta quince usos. Tres: es tan pequeña que entra en tu mochila y se limpia fácil. Si quieres probarla, comenta la palabra LICUADORA y te paso el link con el precio de hoy.",
+        "escenas": [
+          "Texto en pantalla con el número uno y la licuadora girando.",
+          "Persona usando la licuadora en la oficina o universidad.",
+          "Primer plano de la carga USB conectada.",
+          "La licuadora guardada dentro de una mochila o cartera."
+        ],
+        "cta_comentario": "LICUADORA",
+        "caption_seo": "3 razones para tener esta licuadora portátil en Perú. #Peru #LicuadoraPortatil #VidaPractica #JugosRapidos"
+      }
+    ]
+  },
+  {
+    "id": "prod-002",
+    "pais": "PE",
+    "pais_nombre": "Perú",
+    "idioma": "es-PE",
+    "tono": "Español peruano natural y cercano, enfocado en alivio y practicidad.",
+    "slug": "faja-correctora-postura-ergonomica",
+    "nombre": "Corrector de Postura Ergonomico Transpirable",
+    "precio_venta": 45.0,
+    "precio_antes": 79.90,
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "url_tienda": "/PE/faja-correctora-postura-ergonomica.html",
+    "voz_tts": "es-PE-CamilaNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Gancho de dolor / problema cotidiano",
+        "gancho_3s": "¿Pasas horas sentado y terminas con la espalda destruida?",
+        "locucion_completa": "¿Pasas horas sentado y terminas con la espalda destruida? Este corrector de postura ergonómico te recuerda mantener la espalda recta. Te lo colocas como una mochila, ajustas las correas al pecho y listo. Es transpirable, ligero y casi no se nota debajo de la camisa. Envío a todo el Perú.",
+        "escenas": [
+          "Persona encorvada frente a la laptop con gesto de dolor de espalda.",
+          "Primer plano del corrector colocado sobre los hombros.",
+          "La persona ajusta las correas y endereza la espalda.",
+          "La persona trabaja cómoda y con buena postura en la oficina."
+        ],
+        "cta_comentario": "POSTURA",
+        "caption_seo": "Alivia el dolor de espalda con una postura recta y natural. #Peru #CorrectorDePostura #SaludYbienestar #EspaldaSana"
+      },
+      {
+        "variante": 2,
+        "tipo": "Demostración rápida / antes y después",
+        "gancho_3s": "Mira lo que pasa cuando te lo pones.",
+        "locucion_completa": "Antes llegabas a casa encorvado y con dolor de cuello por estar en la laptop. Ahora, te pones el corrector, ajustas las correas y tus hombros vuelven a alinearse. Solo necesitas de treinta a sesenta minutos al día. Es cómodo y discreto. Comenta la palabra POSTURA y te paso el link.",
+        "escenas": [
+          "Antes: persona encorvada y con molestia en el cuello frente a la pantalla.",
+          "Ahora: corrector puesto y espalda alineada.",
+          "Primer plano del tejido transpirable y las correas ajustables.",
+          "La persona estudia o trabaja con las manos libres y postura firme."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Antes y después: corrige tu postura en casa o la oficina. #Peru #AntesYDespues #PosturaRecta #OficinaSaludable"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosidad / 3 razones por las que todos en Perú lo están usando",
+        "gancho_3s": "Tres razones por las que todos en Perú lo están usando.",
+        "locucion_completa": "Tres razones por las que todos en Perú están usando este corrector de postura. Uno: alinea tus hombros y reduce la tensión de la espalda. Dos: es transpirable y queda oculto bajo la ropa. Tres: cuesta mucho menos que una terapia. Comenta POSTURA y te paso el link con el precio de hoy.",
+        "escenas": [
+          "Texto en pantalla con el número uno y la persona con espalda recta.",
+          "Primer plano del corrector debajo de una camiseta.",
+          "Persona usando el corrector mientras camina o estudia.",
+          "Comparación visual del precio con una sesión de terapia."
+        ],
+        "cta_comentario": "POSTURA",
+        "caption_seo": "3 razones para usar este corrector de postura en Perú. #Peru #CorrectorDePostura #Bienestar #VidaSaludable"
+      }
+    ]
+  },
+  {
+    "id": "prod-003",
+    "pais": "US",
+    "pais_nombre": "United States",
+    "idioma": "en-US",
+    "tono": "Natural American English, direct, friendly and benefit-driven.",
+    "slug": "faja-correctora-postura-ergonomica",
+    "nombre": "Breathable Ergonomic Posture Corrector",
+    "precio_venta": 22.99,
+    "precio_antes": 39.99,
+    "moneda": "USD",
+    "simbolo": "$",
+    "url_tienda": "/US/faja-correctora-postura-ergonomica.html",
+    "voz_tts": "en-US-JennyNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Pain hook / everyday problem",
+        "gancho_3s": "Sitting all day and your back is killing you?",
+        "locucion_completa": "Sitting all day and your back is killing you? This breathable posture corrector gently reminds you to sit straight. Put it on like a backpack, adjust the straps, and feel the tension in your upper back ease. It is light and stays hidden under your shirt. Free US shipping today.",
+        "escenas": [
+          "Person slouching at a desk with a hand on their lower back.",
+          "Close-up of the posture corrector going over the shoulders.",
+          "Person adjusting the straps and sitting upright.",
+          "Person working comfortably with a straight back and relaxed shoulders."
+        ],
+        "cta_comentario": "POSTURE",
+        "caption_seo": "End back pain from long desk hours with better posture. #PostureCorrector #BackPainRelief #WorkFromHome #USFinds"
+      },
+      {
+        "variante": 2,
+        "tipo": "Quick demo / before and after",
+        "gancho_3s": "Watch what happens when you put this on.",
+        "locucion_completa": "Watch what happens when you put this on. Before, you slouched at your laptop for hours and came home with a sore neck. Now, the straps gently pull your shoulders back and remind you to sit straight. It is breathable, discreet, and takes seconds to wear. Comment below for the link.",
+        "escenas": [
+          "Before: hunched shoulders and neck discomfort at a laptop.",
+          "After: corrector on and shoulders aligned.",
+          "Close-up of the breathable mesh and adjustable straps.",
+          "Person standing tall and working hands-free with good posture."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Before and after: fix your posture at home or the office. #PostureFix #BeforeAndAfter #DeskSetup #USLife"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosity / 3 reasons everyone in the US is wearing it",
+        "gancho_3s": "Three reasons everyone in the US is wearing this.",
+        "locucion_completa": "Three reasons everyone in the US is wearing this posture corrector. One: it gently straightens your shoulders while you work. Two: the breathable mesh stays hidden under your shirt. Three: it costs less than one massage. Comment the word POSTURE and I will send you the link.",
+        "escenas": [
+          "On-screen text with number one and the person standing straight.",
+          "Close-up of the corrector hidden under a t-shirt.",
+          "Person wearing it while walking or studying.",
+          "Split screen comparing the price to a massage session."
+        ],
+        "cta_comentario": "POSTURE",
+        "caption_seo": "3 reasons to grab this posture corrector today. #PostureCorrector #WellnessFinds #HealthyBack #USDeals"
+      }
+    ]
+  },
+  {
+    "id": "prod-004",
+    "pais": "PE",
+    "pais_nombre": "Perú",
+    "idioma": "es-PE",
+    "tono": "Español peruano natural y cercano, enfocado en practicidad y ahorro.",
+    "slug": "sellador-bolsas-termico-usb",
+    "nombre": "Mini Sellador Termico de Bolsas Recargable",
+    "precio_venta": 29.0,
+    "precio_antes": 49.90,
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "url_tienda": "/PE/sellador-bolsas-termico-usb.html",
+    "voz_tts": "es-PE-CamilaNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Gancho de dolor / problema cotidiano",
+        "gancho_3s": "¿Tus bolsas abiertas hacen que la comida se malogre?",
+        "locucion_completa": "¿Tus bolsas abiertas hacen que la comida se malogre? Las papas se ablandan y el arroz se riega por todos lados. Con este mini sellador térmico cierras cualquier bolsa en segundos. Presionas el botón, pasas el borde de la bolsa y queda hermética. Se carga por USB y cabe en tu cajón. Comenta SELLAR y te paso el link.",
+        "escenas": [
+          "Cocina con bolsas abiertas derramando arroz y snacks.",
+          "Primer plano del mini sellador encendido y calentando.",
+          "La bolsa se desliza por la ranura y queda sellada.",
+          "El sellador se carga por USB junto a la cocina."
+        ],
+        "cta_comentario": "SELLAR",
+        "caption_seo": "Conserva tus alimentos frescos y sin desperdicios. #Peru #SelladorDeBolsas #CocinaPractica #AhorroEnCasa"
+      },
+      {
+        "variante": 2,
+        "tipo": "Demostración rápida / antes y después",
+        "gancho_3s": "Mira qué rápido sella una bolsa.",
+        "locucion_completa": "Antes usabas clips que no sellaban nada y la comida se seguía malogrando. Ahora, calientas el sellador unos segundos, pasas la bolsa por la ranura y queda cerrada al instante. Sin aire y sin humedad. Es recargable por USB y súper portátil. Envío a todo el Perú.",
+        "escenas": [
+          "Antes: clips y bolsas abiertas con comida derramada.",
+          "Ahora: el sellador calienta y cierra la bolsa en segundos.",
+          "Primer plano del sellado hermético terminado.",
+          "El sellador guardado en un cajón o mochila."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Antes y después: sella cualquier bolsa en segundos. #Peru #AntesYDespues #CocinaOrdenada #SnacksFrescos"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosidad / 3 razones por las que todos en Perú lo están usando",
+        "gancho_3s": "Tres razones por las que todos en Perú lo están usando.",
+        "locucion_completa": "Tres razones por las que todos en Perú tienen este sellador de bolsas. Uno: sella snacks, arroz y alimentos congelados en segundos. Dos: se recarga por USB, sin pilas. Tres: es tan pequeño que cabe en la mano. Comenta SELLAR y te paso el link con el precio de hoy.",
+        "escenas": [
+          "Texto en pantalla con el número uno y bolsas de snacks sellándose.",
+          "Primer plano del cable USB conectado al sellador.",
+          "El sellador sostenido en una mano mostrando su tamaño.",
+          "Cajón de cocina ordenado con alimentos sellados."
+        ],
+        "cta_comentario": "SELLAR",
+        "caption_seo": "3 razones para tener este sellador de bolsas en casa. #Peru #SelladorUSB #CocinaInteligente #ComidaFresca"
+      }
+    ]
+  },
+  {
+    "id": "prod-005",
+    "pais": "US",
+    "pais_nombre": "United States",
+    "idioma": "en-US",
+    "tono": "Natural American English, direct, friendly and benefit-driven.",
+    "slug": "sellador-bolsas-termico-usb",
+    "nombre": "Rechargeable Mini Bag Heat Sealer",
+    "precio_venta": 15.99,
+    "precio_antes": 27.99,
+    "moneda": "USD",
+    "simbolo": "$",
+    "url_tienda": "/US/sellador-bolsas-termico-usb.html",
+    "voz_tts": "en-US-JennyNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Pain hook / everyday problem",
+        "gancho_3s": "Are open bags ruining your food?",
+        "locucion_completa": "Are open bags ruining your food? Chips go stale, rice spills, and snacks lose their crunch. This rechargeable mini heat sealer closes any bag in seconds. Just press the button, run the edge through the slot, and it is airtight. It charges by USB and fits in your drawer. Comment SEAL for the link.",
+        "escenas": [
+          "Kitchen counter with open bags spilling chips and rice.",
+          "Close-up of the mini heat sealer heating up.",
+          "The bag edge slides through the slot and gets sealed.",
+          "The sealer charging by USB next to a kitchen drawer."
+        ],
+        "cta_comentario": "SEAL",
+        "caption_seo": "Keep food fresh and stop wasting snacks. #BagSealer #KitchenGadgets #ZeroWaste #USFinds"
+      },
+      {
+        "variante": 2,
+        "tipo": "Quick demo / before and after",
+        "gancho_3s": "Watch how fast this seals a bag.",
+        "locucion_completa": "Watch how fast this seals a bag. Before, you used clips and ties that never really closed. Now, slide the bag along the heated strip and it locks airtight in seconds. No air, no moisture, no wasted food. It is USB rechargeable and fits in your hand. Free US shipping.",
+        "escenas": [
+          "Before: clips and open bags with stale snacks.",
+          "After: the sealer closes the bag in seconds.",
+          "Close-up of the airtight sealed edge.",
+          "The compact sealer tucked into a drawer or backpack."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Before and after: seal any bag in seconds. #BagSealer #KitchenHacks #BeforeAndAfter #USLife"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosity / 3 reasons everyone in the US has one",
+        "gancho_3s": "Three reasons everyone in the US has this sealer.",
+        "locucion_completa": "Three reasons everyone in the US has this bag sealer. One: it seals snacks, rice, and frozen food in seconds. Two: it charges by USB, so no batteries. Three: it is so small it fits in your kitchen drawer. Comment SEAL and I will send you the link.",
+        "escenas": [
+          "On-screen text with number one and snack bags being sealed.",
+          "Close-up of the USB cable charging the sealer.",
+          "The sealer held in one hand showing its size.",
+          "Tidy kitchen drawer with sealed food bags."
+        ],
+        "cta_comentario": "SEAL",
+        "caption_seo": "3 reasons to add this bag sealer to your kitchen. #BagSealer #USBGadgets #KitchenFinds #USDeals"
+      }
+    ]
+  },
+  {
+    "id": "prod-006",
+    "pais": "PE",
+    "pais_nombre": "Perú",
+    "idioma": "es-PE",
+    "tono": "Español peruano natural y cercano, enfocado en comodidad y practicidad.",
+    "slug": "soporte-celular-magnetico-360",
+    "nombre": "Soporte Magnetico Rotatorio 360 para Celular",
+    "precio_venta": 35.0,
+    "precio_antes": 59.90,
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "url_tienda": "/PE/soporte-celular-magnetico-360.html",
+    "voz_tts": "es-PE-CamilaNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Gancho de dolor / problema cotidiano",
+        "gancho_3s": "¿Te duele el cuello por sostener el celular?",
+        "locucion_completa": "¿Te duele el cuello por sostener el celular? Este soporte magnético giratorio lo sujeta firme a cualquier ángulo. Lo pegas en el auto, en tu escritorio o en la cocina y trabajas con las manos libres. El imán de alta fuerza lo mantiene estable incluso en los baches. Comenta SOPORTE y te paso el link.",
+        "escenas": [
+          "Persona sosteniendo el celular con una mano y tocándose el cuello.",
+          "Primer plano del soporte magnético pegado en el tablero del auto.",
+          "El celular se acerca al imán y queda fijo al instante.",
+          "La persona cocina o maneja con las manos libres."
+        ],
+        "cta_comentario": "SOPORTE",
+        "caption_seo": "Mira tu celular cómodamente y con las manos libres. #Peru #SoporteMagnetico #ManosLibres #TecnologiaUtil"
+      },
+      {
+        "variante": 2,
+        "tipo": "Demostración rápida / antes y después",
+        "gancho_3s": "Mira cómo se sostiene el celular.",
+        "locucion_completa": "Antes sostenías el celular con una mano y terminabas con dolor de cuello. Ahora, lo acercas al imán y queda fijo al instante. Gira trescientos sesenta grados para ver videos, mapas o videollamadas cómodamente. La instalación toma segundos. Envío a todo el Perú.",
+        "escenas": [
+          "Antes: celular sostenido con la mano y postura incómoda.",
+          "Ahora: el celular se adhiere al soporte magnético.",
+          "Primer plano del giro de 360 grados del soporte.",
+          "El celular firme en el escritorio durante una videollamada."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Antes y después: celular firme y manos libres en segundos. #Peru #SoporteCelular #AntesYDespues #AccesoriosTech"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosidad / 3 razones por las que todos en Perú lo están usando",
+        "gancho_3s": "Tres razones por las que todos en Perú lo están usando.",
+        "locucion_completa": "Tres razones por las que todos en Perú usan este soporte magnético. Uno: gira trescientos sesenta grados a cualquier ángulo. Dos: el imán mantiene tu celular firme en el auto. Tres: incluye la placa metálica para cualquier modelo y se instala en segundos. Comenta SOPORTE y te paso el link con el precio de hoy.",
+        "escenas": [
+          "Texto en pantalla con el número uno y el soporte girando.",
+          "El celular firme en el auto sobre un camino con baches.",
+          "Primer plano de la placa metálica incluida.",
+          "El soporte instalado en el escritorio o la cocina."
+        ],
+        "cta_comentario": "SOPORTE",
+        "caption_seo": "3 razones para usar este soporte magnético en Perú. #Peru #Soporte360 #AccesoriosCelular #VidaPractica"
+      }
+    ]
+  },
+  {
+    "id": "prod-007",
+    "pais": "US",
+    "pais_nombre": "United States",
+    "idioma": "en-US",
+    "tono": "Natural American English, direct, friendly and benefit-driven.",
+    "slug": "soporte-celular-magnetico-360",
+    "nombre": "360 Rotating Magnetic Phone Mount",
+    "precio_venta": 18.99,
+    "precio_antes": 32.99,
+    "moneda": "USD",
+    "simbolo": "$",
+    "url_tienda": "/US/soporte-celular-magnetico-360.html",
+    "voz_tts": "en-US-JennyNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Pain hook / everyday problem",
+        "gancho_3s": "Your neck hurts from holding your phone?",
+        "locucion_completa": "Your neck hurts from holding your phone? This 360 rotating magnetic mount holds it firmly at any angle. Stick it on your dashboard, desk, or kitchen counter and keep your hands free. The strong magnet keeps your phone stable even on bumpy roads. Comment MAGNET for the link.",
+        "escenas": [
+          "Person holding a phone one-handed while rubbing their neck.",
+          "Close-up of the magnetic mount on a car dashboard.",
+          "The phone snaps onto the magnet and stays put.",
+          "Person cooking or driving hands-free."
+        ],
+        "cta_comentario": "MAGNET",
+        "caption_seo": "Use your phone comfortably with hands-free convenience. #PhoneMount #CarGadgets #HandsFree #USFinds"
+      },
+      {
+        "variante": 2,
+        "tipo": "Quick demo / before and after",
+        "gancho_3s": "Watch how this mount holds a phone.",
+        "locucion_completa": "Watch how this mount holds a phone. Before, you balanced your phone on your hand and ended up with a sore neck. Now, snap it on, rotate it 360 degrees, and watch videos or GPS hands free. Installation takes seconds and the magnet stays firm. Free US shipping.",
+        "escenas": [
+          "Before: phone balanced in one hand at an awkward angle.",
+          "After: phone snaps onto the magnetic mount.",
+          "Close-up of the 360-degree rotation.",
+          "Phone staying steady on a desk during a video call."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Before and after: a firm phone mount in seconds. #PhoneMount #BeforeAndAfter #CarTech #DeskSetup"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosity / 3 reasons everyone in the US is using it",
+        "gancho_3s": "Three reasons everyone in the US is using this mount.",
+        "locucion_completa": "Three reasons everyone in the US is using this phone mount. One: it rotates 360 degrees to any angle. Two: the strong magnet keeps your phone steady in the car. Three: it installs in seconds anywhere. Comment MAGNET and I will send you the link.",
+        "escenas": [
+          "On-screen text with number one and the mount rotating.",
+          "Phone staying firm in the car on a bumpy road.",
+          "Close-up of the included metal plate.",
+          "Mount set up on a desk or kitchen counter."
+        ],
+        "cta_comentario": "MAGNET",
+        "caption_seo": "3 reasons to grab this magnetic phone mount. #PhoneMount #MagSafe #CarGadgets #USDeals"
+      }
+    ]
+  },
+  {
+    "id": "prod-008",
+    "pais": "PE",
+    "pais_nombre": "Perú",
+    "idioma": "es-PE",
+    "tono": "Español peruano natural y cercano, enfocado en ambiente, regalo y facilidad de uso.",
+    "slug": "proyector-galaxia-estrellas-wifi",
+    "nombre": "Proyector Galaxia LED con Control Remoto",
+    "precio_venta": 79.0,
+    "precio_antes": null,
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "url_tienda": "/PE/proyector-galaxia-estrellas-wifi.html",
+    "voz_tts": "es-PE-CamilaNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Gancho de dolor / problema cotidiano",
+        "gancho_3s": "¿Tu cuarto se ve aburrido de noche?",
+        "locucion_completa": "¿Tu cuarto se ve aburrido de noche? Este proyector galaxia llena tu pared de estrellas y nebulosas en segundos. Solo lo conectas, eliges el modo y disfrutas un ambiente relajante. Trae control remoto para cambiar colores sin levantarte. Ideal para dormir, ver películas o regalar. Comenta GALAXIA y te paso el link con envío a todo el Perú.",
+        "escenas": [
+          "Habitación oscura y sencilla antes de encender el proyector.",
+          "La persona enciende el proyector y la pared se llena de estrellas.",
+          "Primer plano del control remoto cambiando los colores.",
+          "Pareja o niño relajado mirando la galaxia desde la cama."
+        ],
+        "cta_comentario": "GALAXIA",
+        "caption_seo": "Crea un ambiente mágico en tu cuarto con este proyector galaxia. #Peru #ProyectorGalaxia #DecoracionHogar #CuartoEstrellado"
+      },
+      {
+        "variante": 2,
+        "tipo": "Demostración rápida / antes y después",
+        "gancho_3s": "Mira cómo cambia tu cuarto en segundos.",
+        "locucion_completa": "Mira cómo cambia tu cuarto en segundos. Antes tu pared estaba vacía y aburrida. Ahora enciendes el proyector, ajustas el ángulo y toda la habitación se llena de estrellas y colores. Trae control remoto y varios modos para cada momento. Se conecta fácil y es perfecto para regalar. Pídelo hoy con envío a Lima y provincias.",
+        "escenas": [
+          "Antes: pared lisa y habitación sin ambiente.",
+          "Ahora: el proyector encendido cubre el techo de estrellas.",
+          "Primer plano de los distintos modos de color proyectados.",
+          "La persona controla el proyector desde la cama con el control remoto."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Antes y después: transforma tu habitación en una galaxia. #Peru #AntesYDespues #ProyectorLED #AmbienteRelajante"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosidad / 3 razones por las que todos en Perú lo están usando",
+        "gancho_3s": "Tres razones por las que todos en Perú lo están usando.",
+        "locucion_completa": "Tres razones por las que todos en Perú están usando este proyector galaxia. Uno: transforma tu cuarto en un cielo estrellado en segundos. Dos: incluye control remoto para cambiar colores sin levantarte. Tres: es el regalo perfecto para niños y parejas. Comenta GALAXIA y te paso el link con el precio de hoy.",
+        "escenas": [
+          "Texto en pantalla con el número uno y la galaxia proyectada.",
+          "Primer plano del control remoto en la mano.",
+          "Niño sorprendido mirando las estrellas en su dormitorio.",
+          "Pareja disfrutando una película bajo la galaxia."
+        ],
+        "cta_comentario": "GALAXIA",
+        "caption_seo": "3 razones para tener este proyector galaxia en casa. #Peru #ProyectorGalaxia #RegalosOriginales #DecoracionCuarto"
+      }
+    ]
+  },
+  {
+    "id": "prod-009",
+    "pais": "PE",
+    "pais_nombre": "Perú",
+    "idioma": "es-PE",
+    "tono": "Español peruano natural y cercano, enfocado en cuidado de la piel y ahorro.",
+    "slug": "limpiador-facial-silicona-sonico",
+    "nombre": "Cepillo Limpiador Facial de Silicona Sonico",
+    "precio_venta": 35.0,
+    "precio_antes": null,
+    "moneda": "PEN",
+    "simbolo": "S/",
+    "url_tienda": "/PE/limpiador-facial-silicona-sonico.html",
+    "voz_tts": "es-PE-CamilaNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Gancho de dolor / problema cotidiano",
+        "gancho_3s": "¿Tu piel queda apagada aunque te laves todos los días?",
+        "locucion_completa": "¿Tu piel queda apagada aunque te laves todos los días? Este cepillo limpiador facial de silicona con vibración sónica limpia tus poros a fondo. Lo humedeces, aplicas tu jabón y masajeas suavemente. Elimina grasa y puntos negros sin irritar. Es suave, resistente al agua y cabe en tu bolso. Comenta PIEL y te paso el link.",
+        "escenas": [
+          "Persona con piel apagada y puntos negros frente al espejo.",
+          "El cepillo de silicona con espuma vibrando sobre el rostro.",
+          "Primer plano de la piel limpia y fresca después del lavado.",
+          "El cepillo guardado en el bolso o en el baño."
+        ],
+        "cta_comentario": "PIEL",
+        "caption_seo": "Limpia tus poros a fondo con este cepillo facial sónico de silicona. #Peru #CuidadoFacial #LimpiadorFacial #PielSana"
+      },
+      {
+        "variante": 2,
+        "tipo": "Demostración rápida / antes y después",
+        "gancho_3s": "Mira la diferencia de lavarte solo con las manos.",
+        "locucion_completa": "Mira la diferencia de lavarte solo con las manos. Antes tu limpieza no llegaba a los poros y sentías la piel grasosa. Ahora humedeces el cepillo, lo enciendes y masajeas tu rostro con vibración suave. La silicona arrastra las impurezas y deja la piel más suave desde el primer uso. Es resistente al agua y dura meses. Envío a todo el Perú.",
+        "escenas": [
+          "Antes: lavado rápido con las manos frente al lavatorio.",
+          "Ahora: el cepillo sónico masajea el rostro con espuma.",
+          "Primer plano de la piel suave y luminosa después del lavado.",
+          "El cepillo enjuagado bajo el caño y listo para guardar."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Antes y después: una limpieza facial más profunda en minutos. #Peru #AntesYDespues #CepilloFacial #LimpiezaProfunda"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosidad / 3 razones por las que todos en Perú lo están usando",
+        "gancho_3s": "Tres razones por las que todos en Perú lo están usando.",
+        "locucion_completa": "Tres razones por las que todos en Perú están usando este cepillo facial sónico. Uno: limpia los poros a fondo con vibración suave. Dos: la silicona cuida tu piel y no la irrita. Tres: cabe en tu bolso y reemplaza varias rutinas costosas. Comenta PIEL y te paso el link con el precio de hoy.",
+        "escenas": [
+          "Texto en pantalla con el número uno y el cepillo vibrando.",
+          "Primer plano de las cerdas de silicona suave.",
+          "La persona usando el cepillo en su rutina de noche.",
+          "El cepillo guardado en una cartera de mano."
+        ],
+        "cta_comentario": "PIEL",
+        "caption_seo": "3 razones para sumar este cepillo facial sónico a tu rutina. #Peru #CepilloFacialSonico #RutinaDePiel #CuidadoPersonal"
+      }
+    ]
+  },
+  {
+    "id": "prod-010",
+    "pais": "US",
+    "pais_nombre": "United States",
+    "idioma": "en-US",
+    "tono": "Natural American English, direct, friendly and benefit-driven.",
+    "slug": "proyector-galaxia-estrellas-wifi",
+    "nombre": "Star Galaxy LED Projector with Remote",
+    "precio_venta": 34.99,
+    "precio_antes": null,
+    "moneda": "USD",
+    "simbolo": "$",
+    "url_tienda": "/US/proyector-galaxia-estrellas-wifi.html",
+    "voz_tts": "en-US-JennyNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Pain hook / everyday problem",
+        "gancho_3s": "Is your bedroom boring at night?",
+        "locucion_completa": "Is your bedroom boring at night? This galaxy projector fills your walls with stars and glowing nebulas in seconds. Just plug it in, pick a mode, and relax under your own private galaxy. The remote lets you switch colors without getting up. Perfect for bedrooms, movie nights, and gifts. Comment GALAXY and I will send you the link.",
+        "escenas": [
+          "Plain dark bedroom before turning on the projector.",
+          "Person turns on the projector and stars cover the walls.",
+          "Close-up of the remote switching colors and modes.",
+          "Couple or kid relaxing in bed under the starry room."
+        ],
+        "cta_comentario": "GALAXY",
+        "caption_seo": "Turn any room into a galaxy with this LED star projector. #GalaxyProjector #RoomDecor #LEDLights #USFinds"
+      },
+      {
+        "variante": 2,
+        "tipo": "Quick demo / before and after",
+        "gancho_3s": "Watch your room transform in seconds.",
+        "locucion_completa": "Watch your room transform in seconds. Before, your wall was plain and boring. Now, turn on the projector, aim it at the wall, and the whole room fills with stars and color. Use the remote to switch modes from bed. It sets up in minutes and makes an easy gift. Free US shipping today.",
+        "escenas": [
+          "Before: blank wall and dim room with no ambience.",
+          "After: ceiling and walls covered in stars and nebulas.",
+          "Close-up of the different color modes projected on the wall.",
+          "Person changing modes from bed with the remote."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Before and after: turn your bedroom into a night sky. #GalaxyProjector #BeforeAndAfter #BedroomDecor #LEDProjector"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosity / 3 reasons everyone in the US is using it",
+        "gancho_3s": "Three reasons everyone in the US is using this projector.",
+        "locucion_completa": "Three reasons everyone in the US is using this galaxy projector. One: it turns your room into a night sky in seconds. Two: the remote changes colors without leaving bed. Three: it makes the perfect gift for kids and couples. Comment GALAXY and I will send you the link.",
+        "escenas": [
+          "On-screen text with number one and the galaxy projected.",
+          "Close-up of the remote control in hand.",
+          "Kid amazed by the stars in their bedroom.",
+          "Couple watching a movie under the galaxy lights."
+        ],
+        "cta_comentario": "GALAXY",
+        "caption_seo": "3 reasons to grab this galaxy projector for your room. #GalaxyProjector #RoomDecor #GiftIdeas #USDeals"
+      }
+    ]
+  },
+  {
+    "id": "prod-011",
+    "pais": "US",
+    "pais_nombre": "United States",
+    "idioma": "en-US",
+    "tono": "Natural American English, direct, friendly and benefit-driven.",
+    "slug": "limpiador-facial-silicona-sonico",
+    "nombre": "Sonic Silicone Facial Cleansing Brush",
+    "precio_venta": 17.99,
+    "precio_antes": null,
+    "moneda": "USD",
+    "simbolo": "$",
+    "url_tienda": "/US/limpiador-facial-silicona-sonico.html",
+    "voz_tts": "en-US-JennyNeural",
+    "requiere_proxy": false,
+    "variantes": [
+      {
+        "variante": 1,
+        "tipo": "Pain hook / everyday problem",
+        "gancho_3s": "Is your skin still dull after washing your face?",
+        "locucion_completa": "Is your skin still dull after washing your face? This sonic silicone facial brush cleans deep into your pores. Wet it, add your cleanser, and massage gently. It lifts oil and blackheads without irritating your skin. It is soft, waterproof, and fits in your bag. Comment SKIN and I will send you the link.",
+        "escenas": [
+          "Person with dull skin and visible blackheads looking in the mirror.",
+          "The silicone brush foaming and vibrating on the face.",
+          "Close-up of clean, fresh skin after washing.",
+          "The brush tucked into a bag or bathroom shelf."
+        ],
+        "cta_comentario": "SKIN",
+        "caption_seo": "Deep-clean your pores with this sonic silicone facial brush. #FacialCleanser #SkincareRoutine #SonicBrush #USFinds"
+      },
+      {
+        "variante": 2,
+        "tipo": "Quick demo / before and after",
+        "gancho_3s": "Watch the difference from washing with your hands.",
+        "locucion_completa": "Watch the difference from washing with your hands. Before, your cleanser never reached your pores and your skin felt greasy. Now, turn on the brush and glide the soft silicone over your face. It lifts impurities and leaves your skin smoother after one use. Waterproof, gentle, and easy to pack. Free US shipping.",
+        "escenas": [
+          "Before: quick wash with hands at the sink.",
+          "After: the sonic brush massaging the face with foam.",
+          "Close-up of smoother, brighter skin after cleansing.",
+          "The brush rinsed under the faucet and ready to store."
+        ],
+        "cta_comentario": "DEMO",
+        "caption_seo": "Before and after: a deeper facial cleanse in minutes. #FacialBrush #BeforeAndAfter #SkincareHacks #CleansingBrush"
+      },
+      {
+        "variante": 3,
+        "tipo": "Curiosity / 3 reasons everyone in the US is using it",
+        "gancho_3s": "Three reasons everyone in the US is using this facial brush.",
+        "locucion_completa": "Three reasons everyone in the US is using this sonic facial brush. One: it cleans deep into pores with gentle vibration. Two: the soft silicone is kind to sensitive skin. Three: it fits in your bag and replaces pricey spa routines. Comment SKIN and I will send you the link.",
+        "escenas": [
+          "On-screen text with number one and the brush vibrating.",
+          "Close-up of the soft silicone bristles.",
+          "Person using the brush in their nighttime routine.",
+          "The brush packed inside a small purse."
+        ],
+        "cta_comentario": "SKIN",
+        "caption_seo": "3 reasons to add this sonic facial brush to your routine. #FacialCleanser #SkincareRoutine #BeautyGadgets #USDeals"
+      }
+    ]
+  }
+]
